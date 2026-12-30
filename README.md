@@ -4,7 +4,7 @@ Aetherlog is a Dalamud companion for the [Aetherlog tracker](https://ffxiv.reint
 
 ## Install
 
-The first package is pending. Once it is published, open Dalamud Settings → Experimental and add this URL under Custom Plugin Repositories.
+Open Dalamud Settings → Experimental and add this URL under Custom Plugin Repositories. Aetherlog 1.7.6 requires Dalamud API 15.
 
 ```text
 https://github.com/reinthx/aetherlog-ffxiv/releases/download/plugin-feed/pluginmaster.json
